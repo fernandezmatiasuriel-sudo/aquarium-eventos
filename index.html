@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquarium Eventos · Salón de fiestas para grandes y chicos · Mataderos</title>
+<meta name="description" content="Salón de fiestas familiar con más de 20 años de experiencia. Eventos para grandes y chicos en Av. Juan B. Alberdi 6134, CABA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bk:#000;--k2:#0D0D0F;--line:#2A2A2E;--w:#F5F5F2;--mute:#8D8D92;--aqua:#7FD6E8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bk);color:var(--w);font-family:'DM Sans',sans-serif;line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,90%);margin:auto}
+nav{position:fixed;inset:0 0 auto;z-index:20;mix-blend-mode:difference}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.logo{font-family:'Josefin Sans';font-weight:300;letter-spacing:.35em;font-size:20px}
+.logo small{display:block;font-size:9px;letter-spacing:.9em;text-align:center;margin-top:2px}
+nav ul{display:flex;gap:40px;list-style:none;font-family:'Josefin Sans';font-weight:300;letter-spacing:.25em;font-size:12px;text-transform:uppercase}
+/* HERO */
+.hero{height:100vh;min-height:620px;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden}
+.ball{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:2px;height:150px;background:#555}
+.ball:after{content:"";position:absolute;top:150px;left:-80px;width:160px;height:160px;border-radius:50%;
+background:repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 1px,transparent 1px 14px),repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 1px,transparent 1px 14px),radial-gradient(circle at 35% 30%,#fff,#c9c9cf 30%,#5c5c66 70%,#1b1b22);
+box-shadow:0 0 60px rgba(127,214,232,.35),0 0 140px rgba(255,255,255,.12);animation:spin 6s linear infinite}
+@keyframes spin{to{filter:hue-rotate(40deg)}}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 10px #fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.1;transform:scale(.4)}}
+.bub{position:absolute;bottom:-60px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.35),transparent 40%);animation:up linear infinite}
+@keyframes up{to{transform:translateY(-120vh)}}
+.hero h1{font-family:'Josefin Sans';font-weight:200;font-size:clamp(54px,11vw,150px);letter-spacing:.18em;line-height:1;margin-top:110px;padding-left:.18em}
+.hero .sub{font-family:'Josefin Sans';font-weight:300;letter-spacing:1em;font-size:13px;color:var(--mute);margin-top:10px;padding-left:1em}
+.hero p{max-width:460px;margin:34px auto 0;color:#C9C9CC}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:30px;padding:16px 34px;border:1px solid var(--w);font-family:'Josefin Sans';letter-spacing:.3em;font-size:12px;text-transform:uppercase;transition:.3s}
+.btn:hover{background:var(--w);color:#000}
+/* años */
+.years{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center;padding:130px 0;border-bottom:1px solid var(--line)}
+.years .n{font-family:'Josefin Sans';font-weight:200;font-size:clamp(120px,18vw,240px);line-height:.8;background:linear-gradient(180deg,#fff,#555);-webkit-background-clip:text;color:transparent}
+.years h2{font-family:'Josefin Sans';font-weight:300;font-size:clamp(28px,3.4vw,44px);line-height:1.2;letter-spacing:.02em}
+.years p{color:var(--mute);margin-top:16px;max-width:520px}
+/* grandes y chicos */
+.two{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.two > div{padding:90px 60px 90px 0}
+.two > div + div{padding:90px 0 90px 60px;border-left:1px solid var(--line)}
+.lab{font-family:'Josefin Sans';letter-spacing:.5em;font-size:12px;color:var(--aqua)}
+.two h3{font-family:'Josefin Sans';font-weight:200;font-size:clamp(40px,5vw,68px);letter-spacing:.06em;margin:14px 0 22px}
+.two ul{list-style:none}
+.two li{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#D6D6D8}
+.two li i{color:var(--mute)}
+/* extras */
+.ex{padding:120px 0;text-align:center}
+.ex h2{font-family:'Josefin Sans';font-weight:200;font-size:clamp(34px,4.4vw,58px);letter-spacing:.12em}
+.row{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.row div{padding:44px 20px;border-right:1px solid var(--line)}
+.row div:last-child{border:none}
+.row i{font-size:34px;color:var(--aqua)}
+.row b{display:block;font-family:'Josefin Sans';font-weight:300;letter-spacing:.2em;margin-top:12px;font-size:14px}
+/* info */
+.info{background:var(--w);color:#000;padding:110px 0}
+.info .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.info h2{font-family:'Josefin Sans';font-weight:200;font-size:clamp(40px,5vw,72px);letter-spacing:.08em;line-height:1}
+.info dl{display:grid;gap:26px}
+.info dt{font-family:'Josefin Sans';letter-spacing:.4em;font-size:11px;color:#777}
+.info dd{font-size:20px;border-bottom:1px solid #ddd;padding-bottom:12px}
+.info .btn{border-color:#000}.info .btn:hover{background:#000;color:#fff}
+footer{padding:30px 0;font-size:12px;color:var(--mute);letter-spacing:.15em}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:30px;box-shadow:0 0 30px rgba(127,214,232,.45)}
+@media(max-width:900px){.years{grid-template-columns:1fr;gap:20px}.two{grid-template-columns:1fr}.two > div,.two > div + div{padding:60px 0;border-left:none}.two > div + div{border-top:1px solid var(--line)}.row{grid-template-columns:1fr 1fr}.row div:nth-child(2){border-right:none}.row div{border-bottom:1px solid var(--line)}.info .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){nav ul{display:none}.hero h1{letter-spacing:.08em;padding-left:.08em}.hero .sub{letter-spacing:.6em}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#" class="logo">AQUARIUM<small>EVENTOS</small></a><ul><li><a href="#eventos">Eventos</a></li><li><a href="#extras">Extras</a></li><li><a href="#visita">Visitanos</a></li></ul></div></nav>
+
+<header class="hero">
+ <span class="ball" aria-hidden="true"></span>
+ <span class="spark" style="left:18%;top:30%"></span><span class="spark" style="left:80%;top:24%;animation-delay:-1s"></span><span class="spark" style="left:70%;top:70%;animation-delay:-2s"></span><span class="spark" style="left:25%;top:75%;animation-delay:-.5s"></span>
+ <span class="bub" style="left:8%;width:40px;height:40px;animation-duration:14s"></span><span class="bub" style="left:88%;width:26px;height:26px;animation-duration:11s;animation-delay:-4s"></span><span class="bub" style="left:62%;width:54px;height:54px;animation-duration:18s;animation-delay:-8s"></span><span class="bub" style="left:30%;width:20px;height:20px;animation-duration:10s;animation-delay:-2s"></span>
+ <div><h1>AQUARIUM</h1><div class="sub">EVENTOS</div>
+ <p>Eventos para grandes y chicos. Un salón familiar donde cada celebración se cuida al detalle.</p>
+ <a class="btn" href="https://wa.me/5491124055669?text=Hola%20Aquarium!%20Quiero%20consultar%20por%20un%20evento" target="_blank">Escribinos <i class="ph ph-arrow-right"></i></a></div>
+</header>
+
+<section class="wrap years">
+ <div class="n">20+</div>
+ <div><h2>Más de veinte años haciendo que cada fiesta salga perfecta.</h2><p>Somos un salón familiar: te acompañamos desde la primera consulta hasta el último invitado, para que vos solo disfrutes.</p></div>
+</section>
+
+<section id="eventos" class="wrap two">
+ <div><span class="lab">KIDS</span><h3>Chicos</h3><ul><li>Pelotero <i class="ph ph-circles-three"></i></li><li>Canchita <i class="ph ph-soccer-ball"></i></li><li>Juegos y animación <i class="ph ph-game-controller"></i></li><li>Show de burbujas <i class="ph ph-drop"></i></li></ul></div>
+ <div><span class="lab">ADULTOS</span><h3>Grandes</h3><ul><li>Cumpleaños y reuniones <i class="ph ph-champagne"></i></li><li>Menú para adultos <i class="ph ph-fork-knife"></i></li><li>Pista con bola de espejos <i class="ph ph-disco-ball"></i></li><li>Promos de temporada <i class="ph ph-tag"></i></li></ul></div>
+</section>
+
+<section id="extras" class="wrap ex">
+ <span class="lab">EXTRAS</span><h2 style="margin-top:14px">SUMÁ BRILLO</h2>
+ <div class="row">
+  <div><i class="ph ph-robot"></i><b>ROBOT LED</b></div>
+  <div><i class="ph ph-bubble"></i><b>BURBUJAS</b></div>
+  <div><i class="ph ph-sparkle"></i><b>AMBIENTACIÓN</b></div>
+  <div><i class="ph ph-cake"></i><b>MESA DULCE</b></div>
+ </div>
+</section>
+
+<section id="visita" class="info"><div class="wrap">
+ <div><h2>VENÍ A<br>CONOCERNOS</h2><a class="btn" href="https://wa.me/5491124055669?text=Hola!%20Quiero%20coordinar%20una%20visita" target="_blank">Coordinar visita <i class="ph ph-whatsapp-logo"></i></a></div>
+ <dl>
+  <div><dt>DIRECCIÓN</dt><dd><a href="https://maps.google.com/?q=Av.+Juan+Bautista+Alberdi+6134,+CABA" target="_blank">Av. Juan Bautista Alberdi 6134, CABA</a></dd></div>
+  <div><dt>ATENCIÓN</dt><dd>Lunes a viernes desde las 9 h</dd></div>
+  <div><dt>WHATSAPP</dt><dd><a href="https://wa.me/5491124055669" target="_blank">11 2405-5669</a></dd></div>
+  <div><dt>GOOGLE</dt><dd>★ 4,5 · más de 640 reseñas</dd></div>
+ </dl>
+</div></section>
+<footer><div class="wrap"><span>© AQUARIUM EVENTOS</span><a href="https://www.instagram.com/aquariumeventos/" target="_blank">@AQUARIUMEVENTOS</a></div></footer>
+<a class="fab" href="https://wa.me/5491124055669?text=Hola%20Aquarium!" target="_blank" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+</body>
+</html>
